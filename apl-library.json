@@ -1,13 +1,13 @@
 {
   "name": "haystack",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "مكتبة haystack للغة APL",
   "description": "البحث والإجابة عن الأسئلة. كلمات عربية للغة APL تلف حزمة haystack.",
   "entry": "haystack_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "farm-haystack"
+    "haystack-ai"
   ],
   "keywords": [
     "apl",
